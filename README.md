@@ -11,36 +11,36 @@ I build native apps for Apple platforms, web apps, and the infrastructure that p
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://geoceptor.com"><img src="https://bcnlab.org/appicons/geoceptor.webp" alt="GeoCeptor app icon" width="48" height="48"></a>&nbsp;&nbsp;<strong><a href="https://geoceptor.com">GeoCeptor</a></strong><br>
+      <a href="https://geoceptor.com"><img src="https://bcnlab.org/appicons/geoceptor.webp" alt="GeoCeptor app icon" width="48" height="48" align="absmiddle"></a>&nbsp;&nbsp;<strong><a href="https://geoceptor.com">GeoCeptor</a></strong><br>
       Location simulation and Safari privacy tools.
       <br><sub>iPhone · iPad · Mac</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://bcnlab.org/liquidfin/"><img src="https://bcnlab.org/appicons/liquidfin.webp" alt="LiquidFin app icon" width="48" height="48"></a>&nbsp;&nbsp;<strong><a href="https://bcnlab.org/liquidfin/">LiquidFin</a></strong><br>
-      A native Jellyfin client across the Apple ecosystem.
+      <a href="https://bcnlab.org/liquidfin/"><img src="https://bcnlab.org/appicons/liquidfin.webp" alt="LiquidFin app icon" width="48" height="48" align="absmiddle"></a>&nbsp;&nbsp;<strong><a href="https://bcnlab.org/liquidfin/">LiquidFin</a></strong><br>
+      Native Jellyfin client for Apple devices.
       <br><sub>iPhone · iPad · Mac · TV · Watch</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://bcnlab.org/mergit/"><img src="https://bcnlab.org/appicons/mergit.webp" alt="Mergit app icon" width="48" height="48"></a>&nbsp;&nbsp;<strong><a href="https://bcnlab.org/mergit/">Mergit</a></strong><br>
+      <a href="https://bcnlab.org/mergit/"><img src="https://bcnlab.org/appicons/mergit.webp" alt="Mergit app icon" width="48" height="48" align="absmiddle"></a>&nbsp;&nbsp;<strong><a href="https://bcnlab.org/mergit/">Mergit</a></strong><br>
       A native GitLab client for code review and CI/CD.
       <br><sub>iPhone · iPad</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://bcnlab.org/turboguessr/"><img src="https://bcnlab.org/appicons/previous/turboguessr.webp" alt="TurboGuessr app icon" width="48" height="48"></a>&nbsp;&nbsp;<strong><a href="https://bcnlab.org/turboguessr/">TurboGuessr</a></strong><br>
+      <a href="https://bcnlab.org/turboguessr/"><img src="https://bcnlab.org/appicons/previous/turboguessr.webp" alt="TurboGuessr app icon" width="48" height="48" align="absmiddle"></a>&nbsp;&nbsp;<strong><a href="https://bcnlab.org/turboguessr/">TurboGuessr</a></strong><br>
       Explore the world and guess where you are.
       <br><sub>iPhone · iPad</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://apps.apple.com/app/id6748674255"><img src="https://bcnlab.org/appicons/previous/overheard.webp" alt="Overheard app icon" width="48" height="48"></a>&nbsp;&nbsp;<strong><a href="https://apps.apple.com/app/id6748674255">Overheard</a></strong><br>
-      A fast-paced music quiz to play solo or with friends.
+      <a href="https://apps.apple.com/app/id6748674255"><img src="https://bcnlab.org/appicons/previous/overheard.webp" alt="Overheard app icon" width="48" height="48" align="absmiddle"></a>&nbsp;&nbsp;<strong><a href="https://apps.apple.com/app/id6748674255">Overheard</a></strong><br>
+      Music quizzes, solo or with friends.
       <br><sub>iPhone · iPad</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://apps.apple.com/app/id6479650868"><img src="https://bcnlab.org/appicons/previous/turboterms.webp" alt="TurboTerms app icon" width="48" height="48"></a>&nbsp;&nbsp;<strong><a href="https://apps.apple.com/app/id6479650868">TurboTerms</a></strong><br>
+      <a href="https://apps.apple.com/app/id6479650868"><img src="https://bcnlab.org/appicons/previous/turboterms.webp" alt="TurboTerms app icon" width="48" height="48" align="absmiddle"></a>&nbsp;&nbsp;<strong><a href="https://apps.apple.com/app/id6479650868">TurboTerms</a></strong><br>
       Vocabulary practice with custom study sets.
       <br><sub>iPhone · iPad · Web</sub>
     </td>
