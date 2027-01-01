@@ -1,21 +1,68 @@
-<h1 align="center">Hi 👋, I'm Vincent Wackler</h1>
-<h2>💫 About Me:</h2>🔭 I’m currently working on GeoCeptor<br><br>👨‍💻 Personal site: https://bcnz.dev<br>💻 Business site: https://bcnlab.org<br><br>📫 How to reach me vincent@bcnz.dev<br>
+# Vincent Wackler
 
+**Independent software developer · Media Informatics student · Founder of [bcnlab](https://bcnlab.org)**
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/vincent-wackler-130b01260) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/vncntwww) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:vincent@bcnz.dev) 
+I build native apps for Apple platforms, web apps, and the infrastructure that powers them. I like taking a product from the first idea all the way to production, whether it's a small tool that solves a problem or an app people use every day.
 
-# 💻 Tech Stack:
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Nuxt JS](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxt.js&logoColor=#00DC82) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Wireguard](https://img.shields.io/badge/wireguard-%2388171A.svg?style=for-the-badge&logo=wireguard&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=TheBeaconCrafter&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=TheBeaconCrafter&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=TheBeaconCrafter&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[Portfolio](https://bcnz.dev) · [bcnlab](https://bcnlab.org) · [LinkedIn](https://linkedin.com/in/vincent-wackler-130b01260) · [X](https://x.com/vncntwww) · [Email](mailto:vincent@bcnz.dev)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=TheBeaconCrafter&theme=transparent&no-frame=false&no-bg=true&margin-w=4)
+## Selected work
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=TheBeaconCrafter&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://geoceptor.com"><img src="https://bcnlab.org/appicons/geoceptor.webp" alt="GeoCeptor app icon" width="48" height="48" align="left"></a>
+      <strong><a href="https://geoceptor.com">GeoCeptor</a></strong><br>
+      Location simulation and Safari privacy tools.
+      <br clear="left"><sub>iPhone · iPad · Mac</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://bcnlab.org/liquidfin/"><img src="https://bcnlab.org/appicons/liquidfin.webp" alt="LiquidFin app icon" width="48" height="48" align="left"></a>
+      <strong><a href="https://bcnlab.org/liquidfin/">LiquidFin</a></strong><br>
+      A native Jellyfin client across the Apple ecosystem.
+      <br clear="left"><sub>iPhone · iPad · Mac · TV · Watch</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://bcnlab.org/mergit/"><img src="https://bcnlab.org/appicons/mergit.webp" alt="Mergit app icon" width="48" height="48" align="left"></a>
+      <strong><a href="https://bcnlab.org/mergit/">Mergit</a></strong><br>
+      A native GitLab client for code review and CI/CD.
+      <br clear="left"><sub>iPhone · iPad</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://bcnlab.org/turboguessr/"><img src="https://bcnlab.org/appicons/previous/turboguessr.webp" alt="TurboGuessr app icon" width="48" height="48" align="left"></a>
+      <strong><a href="https://bcnlab.org/turboguessr/">TurboGuessr</a></strong><br>
+      Explore the world and guess where you are.
+      <br clear="left"><sub>iPhone · iPad</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://apps.apple.com/app/id6748674255"><img src="https://bcnlab.org/appicons/previous/overheard.webp" alt="Overheard app icon" width="48" height="48" align="left"></a>
+      <strong><a href="https://apps.apple.com/app/id6748674255">Overheard</a></strong><br>
+      A fast-paced music quiz to play solo or with friends.
+      <br clear="left"><sub>iPhone · iPad</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://apps.apple.com/app/id6479650868"><img src="https://bcnlab.org/appicons/previous/turboterms.webp" alt="TurboTerms app icon" width="48" height="48" align="left"></a>
+      <strong><a href="https://apps.apple.com/app/id6479650868">TurboTerms</a></strong><br>
+      Vocabulary practice with custom study sets.
+      <br clear="left"><sub>iPhone · iPad · Web</sub>
+    </td>
+  </tr>
+</table>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Open source:** [TurboGuessr Server](https://github.com/TheBeaconCrafter/TurboGuessrServer) (daily challenge API) · [untis-notifier](https://github.com/TheBeaconCrafter/untis-notifier) (timetable notifications)
+
+## What I work with
+
+**Apple development** · Swift, SwiftUI, StoreKit  
+**Web & backend** · TypeScript, Vue, Nuxt, Node.js, Python  
+**Infrastructure** · Linux, Docker, networking, self-hosting
+
+I'm also interested in developer tooling, deployment automation, and building services I can run on my own infrastructure.
+
+## GitHub stats
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=TheBeaconCrafter&theme=dark&hide_border=false" alt="GitHub contribution streak">
