@@ -1,6 +1,6 @@
 # Vincent Wackler
 
-**Independent software developer · Media Informatics student · Founder of [bcnlab](https://bcnlab.org)**
+**Independent software developer · Computer Science student · Founder of [bcnlab](https://bcnlab.org)**
 
 I build native apps for Apple platforms, web apps, and the infrastructure that powers them. I like taking a product from the first idea all the way to production, whether it's a small tool that solves a problem or an app people use every day.
 
