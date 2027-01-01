@@ -47,7 +47,7 @@ I build native apps for Apple platforms, web apps, and the infrastructure that p
   </tr>
 </table>
 
-**Open source:** [TurboGuessr Server](https://github.com/TheBeaconCrafter/TurboGuessrServer) (daily challenge API) · [untis-notifier](https://github.com/TheBeaconCrafter/untis-notifier) (timetable notifications)
+**Open source:** [Fugu](https://github.com/TheBeaconCrafter/fugu) (self-hosted game server panel) · [untis-notifier](https://github.com/TheBeaconCrafter/untis-notifier) (timetable notifications)
 
 ## What I work with
 
